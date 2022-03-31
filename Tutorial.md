@@ -1,0 +1,7 @@
+- `cd /mnt/`
+- 检查存在`.env`文件
+- 检查`.env`文件存在`etd_node_id` field
+- 下载最新的cli如`wget -O cli https://github.com/etherdata-blockchain/admin-cli/releases/download/v0.4.0/etd-linux-arm64`
+- `chmod 777 cli`
+- `./cli --template=template id --environment=production --password=password`
+- `docker-compose up`
