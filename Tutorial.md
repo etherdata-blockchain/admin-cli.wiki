@@ -1,0 +1,3 @@
+- []: `cd /mnt/`
+- []: 检查存在`.env`文件
+- []: 检查`.env`文件存在`etd_node_id` field
